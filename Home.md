@@ -4,6 +4,18 @@
 Datasets can be found at [Kaggle](https://www.kaggle.com/datasets/vikramxd/amazon-business-research-analyst-dataset). This project is conducted as a project demo not a competitive project.
 
 <img src="https://i0.wp.com/soundings.com/wp-content/uploads/2021/03/AMAZON-Logo-Round-BLACK-500px.png?ssl=1" width="70" style="float: right; margin-right: 180px" />
+**Project Goal** 
+
+ _ The goal of the project is to predict the time consumption of each orders received by Amazon. The original data is from more than 40 Indian order sites_ .
+
+<marquee direction="right">&lt;&gt;&lt;&nbsp;&hellip;</marquee>
+
+
+
+ **Timeline** <br />
+ [<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSFFQnve7bOFshpKcuaRNXi-VYmKFjdaQEF3TzCNAIX_ofCLHYWco78GqHA-8AneU3-UAo5EMbmVy3A/pubhtml?widget=true&amp;headers=false"></iframe>](https://docs.google.com/spreadsheets/d/e/2PACX-1vSFFQnve7bOFshpKcuaRNXi-VYmKFjdaQEF3TzCNAIX_ofCLHYWco78GqHA-8AneU3-UAo5EMbmVy3A/pubhtml)
+ 
+ <marquee direction="right">&lt;&gt;&lt;&nbsp;&hellip;</marquee>
 
 
 Below is the  **description**  of the datasets given by the original author:
