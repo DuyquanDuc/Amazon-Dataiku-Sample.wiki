@@ -1,4 +1,4 @@
-# Project Milestone
+# Phase 1: Exploratory Data Analysis (EDA)
 
 
 <br />
