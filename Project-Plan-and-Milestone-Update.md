@@ -4,7 +4,7 @@
 <br />
 
  
-  **Task 1: Business and Data Understanding.** 
+  **Business and Data Understanding** 
  -Within the first week, our mission is to understand the given data and do Exploratory Data Analysis in order to gain more actionable insight into phase 2. After conducting statistical tests and drawing conclusion based on multiple graphs we found:
  
  1. Univariate, Bivariate analysis
