@@ -61,13 +61,13 @@
  
 2. Features Engineering 
 
-  _From the result of the 1st phase, Identify the required features engineering acts that include:
-  ---> Converting Longitude, Latitude into Geo point data ---> According to the visualized map there are 21 cities in total, so use clustering algorithm to classify them then handpick error data
-  ---> Calculating the distance between Restaurants and Delivery point
-  ---> Calculate Time Duration, how long does it take from when the order was placed till the order picked up.
-  ---> Normalizing the time taken to the scale of 5 for later use
+  _From the result of the 1st phase, Identify the required features engineering acts that include:<br />
+  ---> Converting Longitude, Latitude into Geo point data ---> According to the visualized map there are 21 cities in total, so use clustering algorithm to classify them then handpick error data<br />
+  ---> Calculating the distance between Restaurants and Delivery point<br />
+  ---> Calculate Time Duration, how long does it take from when the order was placed till the order picked up<br />
+  ---> Normalizing the time taken to the scale of 5 for later use<br />
 
-  
+  ![Uni2](https://scontent.xx.fbcdn.net/v/t1.15752-9/313478389_1146335466088478_922141079523269372_n.png?stp=dst-png_p206x206&_nc_cat=103&ccb=1-7&_nc_sid=aee45a&_nc_ohc=vLDMOcTporwAX_4auI-&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AdQfGBedzR5JY4z0k-5Yk_7h48u68O1K6JBhYR7BAqcp4w&oe=639E588E)
  3 . Reformatting the test set
   _Applied the same process into the test set to synchronize for scoring later
  
