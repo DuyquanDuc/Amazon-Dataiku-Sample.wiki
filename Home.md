@@ -4,9 +4,7 @@
 Datasets can be found at [Kaggle](https://www.kaggle.com/datasets/vikramxd/amazon-business-research-analyst-dataset). This project is conducted as a project demo not a competitive project.
 
 <img src="https://i0.wp.com/soundings.com/wp-content/uploads/2021/03/AMAZON-Logo-Round-BLACK-500px.png?ssl=1" width="70" style="float: right; margin-right: 180px" />
-<img src="/static/dataiku/images/dss-logo-about.png" width="70" style="float: right; margin-right: 120px" />
-<br />
-<br />
+
 
 Below is the  **description**  of the datasets given by the original author:
 
