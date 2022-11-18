@@ -5,14 +5,14 @@
 
 
  **Project Goal** 
-<br />
+
  _ The goal of the project is to predict the time consumption of each orders received by Amazon. The original data is from more than 40 Indian order sites_ .
 
 <marquee direction="right">&lt;&gt;&lt;&nbsp;&hellip;</marquee>
 
 
 
- **Timeline** 
+ **Timeline** <br />
  [<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSFFQnve7bOFshpKcuaRNXi-VYmKFjdaQEF3TzCNAIX_ofCLHYWco78GqHA-8AneU3-UAo5EMbmVy3A/pubhtml?widget=true&amp;headers=false"></iframe>](https://docs.google.com/spreadsheets/d/e/2PACX-1vSFFQnve7bOFshpKcuaRNXi-VYmKFjdaQEF3TzCNAIX_ofCLHYWco78GqHA-8AneU3-UAo5EMbmVy3A/pubhtml)
  
  <marquee direction="right">&lt;&gt;&lt;&nbsp;&hellip;</marquee>
