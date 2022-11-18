@@ -3,19 +3,6 @@
 
 <br />
 
-
- **Project Goal** 
-
- _ The goal of the project is to predict the time consumption of each orders received by Amazon. The original data is from more than 40 Indian order sites_ .
-
-<marquee direction="right">&lt;&gt;&lt;&nbsp;&hellip;</marquee>
-
-
-
- **Timeline** <br />
- [<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSFFQnve7bOFshpKcuaRNXi-VYmKFjdaQEF3TzCNAIX_ofCLHYWco78GqHA-8AneU3-UAo5EMbmVy3A/pubhtml?widget=true&amp;headers=false"></iframe>](https://docs.google.com/spreadsheets/d/e/2PACX-1vSFFQnve7bOFshpKcuaRNXi-VYmKFjdaQEF3TzCNAIX_ofCLHYWco78GqHA-8AneU3-UAo5EMbmVy3A/pubhtml)
- 
- <marquee direction="right">&lt;&gt;&lt;&nbsp;&hellip;</marquee>
  
   **Task 1: Business and Data Understanding.** 
  -Within the first week, our mission is to understand the given data and do Exploratory Data Analysis in order to gain more actionable insight into phase 2. After conducting statistical tests and drawing conclusion based on multiple graphs we found:
