@@ -5,6 +5,7 @@
 
 
  **Project Goal** 
+<br />
  _ The goal of the project is to predict the time consumption of each orders received by Amazon. The original data is from more than 40 Indian order sites_ .
 
 <marquee direction="right">&lt;&gt;&lt;&nbsp;&hellip;</marquee>
