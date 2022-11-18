@@ -5,9 +5,9 @@
 
  
   **Business and Data Understanding** 
- -Within the first week, our mission is to understand the given data and do Exploratory Data Analysis in order to gain more actionable insight into phase 2. After conducting statistical tests and drawing conclusion based on multiple graphs we found:
+ -Within the first week, our mission is to understand the given data and do Exploratory Data Analysis in order to gain more actionable insight into phase  .After conducting statistical tests and drawing conclusion based on multiple graphs we found:
  
- 1. Univariate, Bivariate analysis
+**1. Univariate, Bivariate analysis**
  
   _How data within each columns distributed, basic stats description like min, max, median, quantile table, etc...
   ---> Finding out outliers, NaN, Empty data, and decoding decoded column._ 
@@ -16,18 +16,18 @@
  ![Uni](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.15752-9/311289922_805284987215300_5962042893079642993_n.png?_nc_cat=104&ccb=1-7&_nc_sid=ae9488&_nc_ohc=CTKtRnoXjVsAX-QTBFo&_nc_ht=scontent-nrt1-1.xx&oh=03_AdQ6mjlS7ZDJNYu_JoFENaFn0YQyD9x5-8UpUSPnDSaaEw&oe=63983689)
  As we can see: Age, Vehicle conditions, Weather, Order type, and Distance are quite equally distribute. While ratings, vehicles type, time taken, Road traffic is quite skewed. We should pay particular attention to the skewed features. It may profoundly affect the model result later.
   
- 2 .Fit Distribution on Targeted Predicting variable( **Time taken** )
+ **2 .Fit Distribution on Targeted Predicting variable( **Time taken** )**
  
   _What kind of distribution data column Time taken belongs to, in this case Weibull and Lognormal Distribution are better fit than the normal distribution. ---> which mean data prediction will have a higher probability to be skewed to the left._ 
   ![Fit](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.15752-9/314734827_645739710379111_473220374110475634_n.png?_nc_cat=110&ccb=1-7&_nc_sid=ae9488&_nc_ohc=7iRO8OMw8ekAX_6ZYMt&_nc_ht=scontent-nrt1-1.xx&oh=03_AdR2NiCZqBcWjopgSDp18lXMlEWXoc6mPbFXshcEzW8b0A&oe=63983681)
  
- 3 .Pearson Correlation Matrix
+ **3 .Pearson Correlation Matrix**
  
   _How strong each collumns in the dataset correlate with each others._    _---> Which features have a stronger correlation to the target variable_ 
   ![Pearson Cormax](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.15752-9/312087300_430259462609482_2653209395833086402_n.png?_nc_cat=101&ccb=1-7&_nc_sid=ae9488&_nc_ohc=_exXGXCsVEYAX9GLyYk&_nc_ht=scontent-nrt1-1.xx&oh=03_AdQdtzVghSN84LY2W7x0s3OTvceXv45YJ-RmFrVRNc9gwg&oe=6398356D)
   As we see, each features have a low correlation with each others which is good because that prove these features are useful in their own way. On the other hand, they all have a weak correlation with the targeted variables.
   
-  4. Visualization between 3 and more features.
+ ** 4. Visualization between 3 and more features.**
   
    -Visualization show that there are some weird distribution in the distance variable. They should be continuous but when visualized they looked like that of categorical.
    
@@ -47,7 +47,7 @@
   **Data Preparation** 
  -Data understanding involves accessing the data and exploring it using tables and graphics that can be organized in Dataiku. After determining the quality of the data. The results of these steps in the project documentation are:
  
- 1. Select and clean data
+ **1. Select and clean data**
  
   _From the result of the 1st phase, Identify the required cleaning action that includes<br />
   ---> Separating out outliers (1)<br />
@@ -59,7 +59,7 @@
   ![Uni1](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.15752-9/312204298_1298718974221041_6830505191855202880_n.png?_nc_cat=103&ccb=1-7&_nc_sid=ae9488&_nc_ohc=VQPGQS-JJdUAX_0Vh2_&_nc_ht=scontent-nrt1-1.xx&oh=03_AdTPYIlShVWzyp1jgImb0VwbsAPhLZLQ-FyMXw9iPTsLDg&oe=639E7549)
   (1)From separating outlier and examining these data my finding is that: Most of the outlier resides in columns Age and Distance. With Distance being the most noticeable as these outlier can surpass thousands of kilometer delivery in just within an hour, which does not make sense and served to be deleted. Age column outlier mostly is 0, so the most logical assumption is that they dont have the info on that person age, and my solution is to also delete that. Overall, total rows deleted was 336.
  
-2. Features Engineering 
+**2. Features Engineering **
 
   _From the result of the 1st phase, Identify the required features engineering acts that include:<br />
   ---> Converting Longitude, Latitude into Geo point data ---> According to the visualized map there are 21 cities in total, so use clustering algorithm to classify them then handpick error data<br />
@@ -69,11 +69,11 @@
 
   ![Uni2](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.15752-9/313478389_1146335466088478_922141079523269372_n.png?_nc_cat=103&ccb=1-7&_nc_sid=ae9488&_nc_ohc=vLDMOcTporwAX-pxtZw&_nc_ht=scontent-nrt1-1.xx&oh=03_AdSLKCiz-Km9NRC0zzz5qevTyBAfxvwvDnAsxgx52atsIA&oe=639E588E)
 <br />
- 3 . Reformatting the test set
+ **3 . Reformatting the test set**
 <br />
   _Applied the same process into the test set to synchronize for scoring later
  <br />
-4. Revisiting all the first phase steps for the new cleaned set of data
+**4. Revisiting all the first phase steps for the new cleaned set of data**
 
   
  
