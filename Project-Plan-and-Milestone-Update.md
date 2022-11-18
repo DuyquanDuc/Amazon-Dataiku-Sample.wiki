@@ -49,10 +49,10 @@
  
  1. Select and clean data
  
-  _From the result of the 1st phase, Identify the required cleaning action that includes
-  ---> Separating out outliers (1)
-  ---> Deleting NaN, Empty data
-  ---> Decoding multiple decoded columns
+  _From the result of the 1st phase, Identify the required cleaning action that includes<br />
+  ---> Separating out outliers (1)<br />
+  ---> Deleting NaN, Empty data<br />
+  ---> Decoding multiple decoded columns<br />
   ---> Reformat time recorded inconsistency
 <br/>
 
