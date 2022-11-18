@@ -9,7 +9,7 @@
  
  1. Univariate, Bivariate analysis
  
-  _How data within each columns distributed, basic stats description like min, max, meadian, quantile table, etc...
+  _How data within each columns distributed, basic stats description like min, max, median, quantile table, etc...
   ---> Finding out outliers, NaN, Empty data, and decoding decoded column._ 
   
  How each column related to targeted predicting variable ---> Recognizing patterns in order to manipulate algorithm parameter later in modelling phase_ 
@@ -43,29 +43,31 @@
 <br />
 
 
- **Project Goal** 
- _ The goal of the project is to predict the time consumption of each orders received by Amazon. The original data is from more than 40 Indian order sites_ .
-
-<marquee direction="right">&lt;&gt;&lt;&nbsp;&hellip;</marquee>
-
-
-
- **Timeline** 
- ![Plan](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.15752-9/311938306_878286946498833_2312207955826182651_n.png?_nc_cat=107&ccb=1-7&_nc_sid=ae9488&_nc_ohc=auZQDBKNtrsAX-j5hLe&_nc_ht=scontent-nrt1-1.xx&oh=03_AdSMWxHSeVQW8FKkDcAlLI5KygjsnUwGfYd10ANppFkDAg&oe=63982385)
  
- <marquee direction="right">&lt;&gt;&lt;&nbsp;&hellip;</marquee>
+  **Data Preparation** 
+ -Data understanding involves accessing the data and exploring it using tables and graphics that can be organized in Dataiku. After determining the quality of the data. The results of these steps in the project documentation are:
  
-  **Task 1: Business and Data Understanding.** 
- -Within the first week, our mission is to understand the given data and do Exploratory Data Analysis in order to gain more actionable insight into phase 2. After conducting statistical tests and drawing conclusion based on multiple graphs we found:
+ 1. Select and clean data
  
- 1. Univariate, Bivariate analysis
- 
-  _How data within each columns distributed, basic stats description like min, max, meadian, quantile table, etc...
-  ---> Finding out outliers, NaN, Empty data, and decoding decoded column._ 
+  _From the result of the 1st phase, Identify the required cleaning action that includes
+  ---> Separating out outliers (1)
+  ---> Deleting NaN, Empty data
+  ---> Decoding multiple decoded columns
+  ---> Reformat time recorded inconsistency
+
   
- How each column related to targeted predicting variable ---> Recognizing patterns in order to manipulate algorithm parameter later in modelling phase_ 
- ![Uni](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.15752-9/311289922_805284987215300_5962042893079642993_n.png?_nc_cat=104&ccb=1-7&_nc_sid=ae9488&_nc_ohc=CTKtRnoXjVsAX-QTBFo&_nc_ht=scontent-nrt1-1.xx&oh=03_AdQ6mjlS7ZDJNYu_JoFENaFn0YQyD9x5-8UpUSPnDSaaEw&oe=63983689)
- As we can see: Age, Vehicle conditions, Weather, Order type, and Distance are quite equally distribute. While ratings, vehicles type, time taken, Road traffic is quite skewed. We should pay particular attention to the skewed features. It may profoundly affect the model result later.
+  (1)From separating outlier and examining these data my finding is that: Most of the outlier resides in columns Age and Distance. With Distance being the most noticeable as these outlier can surpass thousands of kilometer delivery in just within an hour, which does not make sense and served to be deleted. Age column outlier mostly is 0, so the most logical assumption is that they dont have the info on that person age, and my solution is to also delete that. Overall, total rows deleted was 336.
+ 
+2. Features Engineering 
+
+  _From the result of the 1st phase, Identify the required features engineering acts that include:
+  ---> Converting Longitude, Latitude into Geo point data ---> According to the visualized map there are 21 cities in total, so use clustering algorithm to classify them then handpick error data
+  ---> Calculating the distance between Restaurants and Delivery point
+  ---> Calculate Time Duration, how long does it take from when the order was placed till the order picked up.
+  ---> Normalizing the time taken to the scale of 5 for later use
+
+
+
   
  2 .Fit Distribution on Targeted Predicting variable( **Time taken** )
  
