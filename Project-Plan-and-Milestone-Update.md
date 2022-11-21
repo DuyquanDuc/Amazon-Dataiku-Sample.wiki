@@ -59,7 +59,7 @@
   ![Uni1](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.15752-9/312204298_1298718974221041_6830505191855202880_n.png?_nc_cat=103&ccb=1-7&_nc_sid=ae9488&_nc_ohc=VQPGQS-JJdUAX_0Vh2_&_nc_ht=scontent-nrt1-1.xx&oh=03_AdTPYIlShVWzyp1jgImb0VwbsAPhLZLQ-FyMXw9iPTsLDg&oe=639E7549)
   (1)From separating outlier and examining these data my finding is that: Most of the outlier resides in columns Age and Distance. With Distance being the most noticeable as these outlier can surpass thousands of kilometer delivery in just within an hour, which does not make sense and served to be deleted. Age column outlier mostly is 0, so the most logical assumption is that they dont have the info on that person age, and my solution is to also delete that. Overall, total rows deleted was 336.
  
-**2. Features Engineering **
+**2. Features Engineering**
 
   _From the result of the 1st phase, Identify the required features engineering acts that include:<br />
   ---> Converting Longitude, Latitude into Geo point data ---> According to the visualized map there are 21 cities in total, so use clustering algorithm to classify them then handpick error data<br />
@@ -69,7 +69,7 @@
 
   ![Uni2](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.15752-9/313478389_1146335466088478_922141079523269372_n.png?_nc_cat=103&ccb=1-7&_nc_sid=ae9488&_nc_ohc=vLDMOcTporwAX-pxtZw&_nc_ht=scontent-nrt1-1.xx&oh=03_AdSLKCiz-Km9NRC0zzz5qevTyBAfxvwvDnAsxgx52atsIA&oe=639E588E)
 <br />
- ** 3 . Reformatting the test set**
+ **3 . Reformatting the test set**
 <br />
   _Applied the same process into the test set to synchronize for scoring later
  <br />
