@@ -69,7 +69,7 @@
 
   ![Uni2](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.15752-9/313478389_1146335466088478_922141079523269372_n.png?_nc_cat=103&ccb=1-7&_nc_sid=ae9488&_nc_ohc=vLDMOcTporwAX-pxtZw&_nc_ht=scontent-nrt1-1.xx&oh=03_AdSLKCiz-Km9NRC0zzz5qevTyBAfxvwvDnAsxgx52atsIA&oe=639E588E)
 <br />
- **3 . Reformatting the test set**
+ ** 3 . Reformatting the test set**
 <br />
   _Applied the same process into the test set to synchronize for scoring later
  <br />
