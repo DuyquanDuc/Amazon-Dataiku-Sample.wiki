@@ -74,10 +74,27 @@
   _Applied the same process into the test set to synchronize for scoring later
  <br />
 **4. Revisiting all the first phase steps for the new cleaned set of data**
-
- ![scatterplot 1](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.15752-9/313200258_839337953782502_7085234677163622321_n.png?_nc_cat=101&ccb=1-7&_nc_sid=ae9488&_nc_ohc=Oe3-opuBv_sAX82kbus&_nc_ht=scontent-nrt1-1.xx&oh=03_AdQOOXlqgf3JvEfGb7nWLd0nSsH6gmrRNf-kNW31DMgY5g&oe=63A2AF58)
-
 ![Viz2](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.15752-9/313919652_685178979641635_2942568277849960409_n.png?_nc_cat=107&ccb=1-7&_nc_sid=ae9488&_nc_ohc=lPE8KFqpTrkAX_3Mmvn&_nc_ht=scontent-nrt1-1.xx&oh=03_AdSqH4x7RL5ko6shMXt2GR8ripKCtGqDmA7-YxoEU5H7RQ&oe=63A2AFAC)
+<br />
+ _From the result of the clustering using k-mean interactive clustering algorithm, the Geolocation is divided into 22 clusters with little to no errors.
+<br />
+_From the Histogram we also can see clearly that the pick up time are not normally distributed, this is later discovered that there is an error in the time format.<br />
+  ---> The result after fixing the wrong format time duration can be seen in the EDA2 slides.
+<br />
+ ![scatterplot 1](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.15752-9/313200258_839337953782502_7085234677163622321_n.png?_nc_cat=101&ccb=1-7&_nc_sid=ae9488&_nc_ohc=Oe3-opuBv_sAX82kbus&_nc_ht=scontent-nrt1-1.xx&oh=03_AdQOOXlqgf3JvEfGb7nWLd0nSsH6gmrRNf-kNW31DMgY5g&oe=63A2AF58)
+<br />
+_From the Scatter plot we can see the data is now normally distributed and valid, this suggested that all the cities may have the same patterns.<br />
+
+
+# Phase 3: Modelling
+
+**1. Overview modelling - Baseline model**
+
+
+
+
+
+
  
  
  
