@@ -104,11 +104,12 @@ Individual Explanation also gave unlikely answers. With the less suspicious feat
 - Increased max depth to 50
 - Tried out different learning rates: 0.01, 0.1, 0.5
 - Tried out different combinations of parameter
+<br />
 **3. Analyzing errors**
 - I split the error belong to the 3th standard deviation, which is > 2.5, and < 2.75
 - I visualize the relationship among features and the errors
-- I tried to learn the error pattern using another algorithm
-------> Almost no Pattern
+- I tried to learn the error pattern using another algorithm<br />
+------> Almost no Pattern<br />
 ------> I came to a conclusion that:
 - There are no pattern on the error set
 - Gotta go back with the feature engineering and feature selection to improve the model.
