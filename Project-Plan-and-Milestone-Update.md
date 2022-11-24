@@ -91,6 +91,28 @@ _From the Scatter plot we can see the data is now normally distributed and valid
 **1. Overview modelling - Baseline model**
 
 
+1. I tried to run multiple baseline models using XG boost, Random Forest, Ridge Regression etc…
+   -----> 	Result: Highest R2 Score is 0.76
+After that I tried digging deeper by looking at the partial independence of the predicted data and found out some abnormalities:
+- Multiple Delivery is 3 should make the delivery time longer but the correlation is -0.228. (This is the reason why lots of instances predicted wrong because if it is 2 the correlation is positive 7)
+- Delivery Person Rating correlation peaked at 4.5 then drastically drop ( What is the reason behind this, Im investigating).
+Individual Explanation also gave unlikely answers. With the less suspicious feature being the most influencing on prediction
+
+
+2. I try tuning difference algorithm parameter:
+Increased number of tree to 10000
+Increased max depth to 50
+Tried out different learning rates: 0.01, 0.1, 0.5
+Tried out different combinations of parameter
+3. Analyzing errors
+I split the error belong to the 3th standard deviation, which is > 2.5, and < 2.75
+I visualize the relationship among features and the errors
+I tried to learn the error pattern using another algorithm
+------> Almost no Pattern
+I came to a conclusion that:
+There are no pattern on the error set
+Gotta go back with the feature engineering and feature selection to improve the model.
+Try ensembles with different models with different combinations of features.
 
 
 
