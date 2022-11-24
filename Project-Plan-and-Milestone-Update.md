@@ -100,19 +100,19 @@ Individual Explanation also gave unlikely answers. With the less suspicious feat
 
 
 **2. I try tuning difference algorithm parameter:**
-Increased number of tree to 10000
-Increased max depth to 50
-Tried out different learning rates: 0.01, 0.1, 0.5
-Tried out different combinations of parameter
+- Increased number of tree to 10000
+- Increased max depth to 50
+- Tried out different learning rates: 0.01, 0.1, 0.5
+- Tried out different combinations of parameter
 **3. Analyzing errors**
-I split the error belong to the 3th standard deviation, which is > 2.5, and < 2.75
-I visualize the relationship among features and the errors
-I tried to learn the error pattern using another algorithm
+- I split the error belong to the 3th standard deviation, which is > 2.5, and < 2.75
+- I visualize the relationship among features and the errors
+- I tried to learn the error pattern using another algorithm
 ------> Almost no Pattern
-I came to a conclusion that:
-There are no pattern on the error set
-Gotta go back with the feature engineering and feature selection to improve the model.
-Try ensembles with different models with different combinations of features.
+------> I came to a conclusion that:
+- There are no pattern on the error set
+- Gotta go back with the feature engineering and feature selection to improve the model.
+- Try ensembles with different models with different combinations of features.
 
 
 
